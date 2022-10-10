@@ -13,8 +13,6 @@ Choose the following dependencies:
 
 * Spring Boot DevTools
 
-* Thymeleaf
-
 * MySQL Driver
 
 * Spring Data JPA
