@@ -58,4 +58,77 @@ JSP pages work with JSTL tag library. Add the following lines after `<!doctype h
 <%@ taglib prefix="c" uri="http://java.sun.com/jsp/jstl/core"%>
 ``` 
 
+### 6. Configure Servlet Dispatcher on main program
+
+Make sure your main program is prepared for SpringBootServletInitializer. Have a look into the code below and setup yours.
+
+```java
+@SpringBootApplication
+public class Asgnmt1Application extends SpringBootServletInitializer {
+	
+	@Override
+	protected SpringApplicationBuilder configure(SpringApplicationBuilder application) {
+		return application.sources(Asgnmt1Application.class);
+	}
+
+	public static void main(String[] args) {
+		SpringApplication.run(Asgnmt1Application.class, args);
+	}
+}
+```
+
+### 7. Create Controller package and a Controller Class for Routing setup
+
+Createa a package for Controller. Then setup a simple controller. 
+
+```java
+@Controller
+public class CommonController {
+	
+	// get homepage
+	@GetMapping("/")
+	public String getHomePage() {
+		return "index";
+	}
+	
+	// get about page
+	@GetMapping("/about")
+	public String getAboutPage() {
+		return "about";
+	}
+	
+	// get contact page
+	@GetMapping("/contact")
+	public String getContactPage() {
+		return "contact";
+	}
+	
+	// get signin page
+	@GetMapping("/signin")
+	public String getSignInPage() {
+		return "signin";
+	}
+	
+	// get signup page
+	@GetMapping("/signup")
+	public String getSignUpPage() {
+		return "signup";
+	}
+	
+	// get dashboard page
+	@GetMapping("/dashboard")
+	public String getDashboardPage() {
+		return "dashboard";
+	}
+}
+```
+
+### 7. Run your Application
+
+Simply right-click on your main program, then `Run As` > `2 Java Application`. 
+
+![Run as Java App](https://i.postimg.cc/MTbXP4SK/ezgif-com-gif-maker.gif)
+
+Test your running application through web browser. Now you can start fixing all the anchor links of your website. 
+
 
