@@ -31,10 +31,12 @@ Unzip the project. Import as existing Maven project into Eclipse development env
 
 ### 3. Add persistance configuration on application.properties
 
-Create your database accordingly. For example, the database schema here is `springboot_login`. Ensure that your username and password for database are correct. 
+Create your database accordingly. For example, the database schema here is `linkedmein`. Since im using XAMPP, i will create a database scheme named `linkedmein` through phpmyadmin page.  
+
+Ensure that your username and password for database are correct. 
 
 ```properties
-spring.datasource.url=jdbc:mysql://localhost:3306/springboot_login
+spring.datasource.url=jdbc:mysql://localhost:3306/linkedmein
 spring.datasource.username=root
 spring.datasource.password=mynewpass
 spring.datasource.driver=com.mysql.cj.jdbc.Driver
