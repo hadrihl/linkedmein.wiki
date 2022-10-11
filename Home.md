@@ -3,6 +3,14 @@ Welcome to the linkedmein wiki!
 
 # Howto 101
 
+## Pre-requisites
+
+* Development IDE (Eclipse/Spring Tools)
+
+* Frontend/backend tech pack (XAMPP)
+
+* Git
+
 ## Setup Spring Boot Web Development Project
 
 ### 1. Generate project with Spring Initializr
