@@ -13,7 +13,7 @@ Welcome to the linkedmein wiki!
 
 ## Setup Spring Boot Web Development Project
 
-### 1. Generate project with Spring Initializr
+### 1. Generate project with Spring Initializr `start.spring.io`
 
 Choose the following dependencies: 
 
