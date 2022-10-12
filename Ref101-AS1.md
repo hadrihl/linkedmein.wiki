@@ -131,3 +131,7 @@ Run your application. Try to perform signup (register) for a new user to create 
 
 ![demo](https://i.postimg.cc/0Ng6LPdZ/ezgif-com-gif-maker-1.gif)
 
+
+# Registration Confirmation/Verification with Email
+
+//ToDo
