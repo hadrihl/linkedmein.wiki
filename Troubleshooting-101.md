@@ -12,4 +12,6 @@ update your pom.xml
                     	<version>5.5.2</version>
                 	</dependency>
             </dependencies>
+</plugin>
+
 ```
