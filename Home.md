@@ -89,7 +89,7 @@ public class Asgnmt1Application extends SpringBootServletInitializer {
 
 ### 7. Create Controller package and a Controller Class for Routing setup
 
-Createa a package for Controller. Then setup a simple controller. 
+Create a package for Controller. Then setup a simple controller. 
 
 ```java
 @Controller
