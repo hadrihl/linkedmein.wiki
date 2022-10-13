@@ -1,6 +1,4 @@
-#TODO
-
-## Scenario
+# Scenario
 
 You have been approached by ‘ABC Jobs Pte Ltd’ as a website developer to develop a
 community portal for Software Developers. The project will be carried over through
