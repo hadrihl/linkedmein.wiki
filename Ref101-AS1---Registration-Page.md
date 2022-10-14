@@ -105,7 +105,7 @@ Here i will just show form element which accept input to process the registratio
             </form>
 ```
 
-## Create/update your Controller class
+## Update your Controller class
 
 ```java
 @Controller
