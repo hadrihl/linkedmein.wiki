@@ -73,110 +73,6 @@ public class SecurityConfig {
 
 ## Setup User Sign-in
 
-Here we assume we want to develop a role-based authorization. 
-
-![user-role-table](https://i.postimg.cc/8P8pT4Rk/user-role-authorization-drawio.png)
-
-A `user` can have more than one role, and a `role` can be assigned to one or more users. In this scene, we have two role; 
-
-* `VIEW_STORE` - user can view the store
-
-*  `ADD_STORE` - user can add/delete the store
-
-### Create an entity classes for User and Role
-
-Creating a `User` entity and `Role` entity as follow. A `user` entity has a set of Roles, but the `role` does not have any references of `User`. That means updating a `User` object would not change the associated `Role` objects. In this case, no need to create User class, but update it. 
-
-```java
-/* file: User.java */
-@Entity
-@Table(name = "users")
-public class User {
-
-	@Id
-	@GeneratedValue(strategy = GenerationType.IDENTITY)
-	private Integer id;
-	
-	private String email;
-	private String username;
-	private String password;
-	...
-
-	@ManyToMany
-	@JoinTable(
-			name = "user_roles",
-			joinColumns = @JoinColumn(name = "user_id"),
-			inverseJoinColumns = @JoinColumn(name = "role_id")
-			)
-	private Set<Role> roles = new HashSet<>();
-
-        // Getters and Setters
-```
-
-```java
-/* file: Role.java */
-@Entity
-@Table(name = "role")
-public class Role {
-	
-	@Id
-	@GeneratedValue(strategy = GenerationType.IDENTITY)
-	private Integer id;
-	
-	private String name;
-
-        @ManyToMany(mappedBy = "roles")
-	private Set<User> users = new HashSet<>();
-
-        // Getters and Setters
-```
-
-Create Tables
-
-the `users` table store credentials and the `roles` table stores authorities (rights). The entity relationship between `users` and `roles` is many-to-many. A user can have one or more roles, and a role can be assigned to one or more users. Therefore we need intermediate table `user_roles` to realize many-to-many association. No need to create User table again since it already existed, instead create table for `roles` and `users_roles`. 
-
-```sql
-create table `users` (
-    id int not null auto_increment,
-    email varchar(255) not null,
-    username varchar(255) not null,
-    password varchar(64) not null,
-    primary key (id)
-);
-
-create table `roles` (
-    id int not null auto_increment,
-    name varchar(255) not null,
-    primary key (id)
-);
-
-create table `users_roles` (
-    user_id int not null,
-    role_id int not null,
-    key `user_fk_idx` (`user_id`),
-    key `role_fk_idx` (`role_id`),
-    constraint `role_fk` foreign key (`role_id`) references `roles` (`id`),
-    constraint `user_fk` foreign key (`user_id`) references `users` (`id`)
-);
-```
-
-### Create a Repository
-
-P/S: No need to create User repository class anymore if you already have one. Update when necessary. 
-
-```java
-/* file: UserRepository.java */
-public interface UserRepository extends JpaRepository<User, Integer> {
-
-}
-
-/* file: RoleRepository.java */
-public interface RoleRepository extends JpaRepository<Role, Integer> {
-
-}
-```
-
-
 ### Create your login page
 
 Here we build a simple login page.
@@ -194,7 +90,7 @@ Here we build a simple login page.
   </head>
   <body>
   
-    <form class="mt-5" action="#" method="post">
+    <form class="mt-5" action="/login" method="post">
     	<input type="hidden" name="${_csrf.parameterName}"
 						value="${_csrf.token}" />
 						
@@ -254,15 +150,7 @@ public class CustomUserDetails implements UserDetails {
 
 	@Override
 	public Collection<? extends GrantedAuthority> getAuthorities() {
-		Set<Role> roles = user.getRoles();
-		
-		List<SimpleGrantedAuthority> authorities = new ArrayList<>();
-		
-		for(Role role: roles) {
-			authorities.add(new SimpleGrantedAuthority(role.getName()));
-		}
-		
-		return authorities;
+		return null;
 	}
 
 	@Override
