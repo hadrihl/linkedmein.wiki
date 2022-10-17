@@ -1,4 +1,10 @@
-**_This should serve as development reference only_**.
+**_This should serve as development reference only_**. This tutorial was made possible through the credits:
+
+* https://www.codejava.net/frameworks/spring-boot/spring-boot-security-role-based-authorization-tutorial
+
+* https://www.codejava.net/frameworks/spring-boot/user-registration-and-login-tutorial
+
+* https://www.codejava.net/frameworks/spring-boot/email-verification-example
 
 # Introduction to Spring Security
 
