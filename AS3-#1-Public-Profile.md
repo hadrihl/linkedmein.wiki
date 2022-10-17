@@ -115,3 +115,18 @@ public class UserService {
 	}
 }
 ```
+
+### Update your Controller to retrieve User Information
+
+This is totally not a good solution where you retrieve all user's information (including salted/hashed password). I keep this task for `atas` marks [😁](https://emojipedia.org/beaming-face-with-smiling-eyes/)
+
+
+```java
+@GetMapping("/dashboard")
+	public String getDashboardPage(Model model) {
+		List<User> users = userService.retrieveAllUserProfile();
+		model.addAttribute("users", users);
+		
+		return "dashboard";
+	}
+```
