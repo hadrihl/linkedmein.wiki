@@ -81,7 +81,7 @@ This is final look on the code:
 </table>
 ```
 
-Currently, if you refresh, you should see `No user found` message. This is because we have not config our controller to retrieve user profile information. 
+Have a clear look at `<c:forEach>` section. This is where you want your loop to be with. For every iteration of user's information, you want to view it in table row. Currently, if you refresh, you should see `No user found` message. This is because we have not config our controller to retrieve user profile information. 
 
 ![user not found](https://i.postimg.cc/pTTzwKz4/Capture.png)
 
