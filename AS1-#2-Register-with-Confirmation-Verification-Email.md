@@ -1,5 +1,3 @@
-# Registration Confirmation/Verification with Email
-
 Follow the tutorial here. 
 
 * https://www.codejava.net/frameworks/spring-boot/email-verification-example
