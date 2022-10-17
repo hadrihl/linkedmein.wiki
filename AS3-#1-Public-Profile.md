@@ -118,7 +118,7 @@ public class UserService {
 
 ### Update your Controller to retrieve User Information
 
-This is totally not a good solution where you retrieve all user's information (including salted/hashed password). I keep this task for `atas` marks [😁](https://emojipedia.org/beaming-face-with-smiling-eyes/)
+This is totally not a good solution where you retrieve all user's information (including salted/hashed password). I keep this task for [💯](https://emojipedia.org/hundred-points/) "atas" marks [😁](https://emojipedia.org/beaming-face-with-smiling-eyes/)
 
 
 ```java
@@ -129,4 +129,4 @@ This is totally not a good solution where you retrieve all user's information (i
 		
 		return "dashboard";
 	}
-```
+``
