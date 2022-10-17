@@ -87,7 +87,7 @@ Have a clear look at `<c:forEach>` section. This is where you want your loop to 
 
 ### Update your UserService class to Retrieve User Profile Information
 
-Create a new method named `retrieveAllUserProfile()` to return user's information. 
+Create a new method named `retrieveAllUserProfile()` to return user's information in your `UserService` class.
 
 ```java
 @Service
