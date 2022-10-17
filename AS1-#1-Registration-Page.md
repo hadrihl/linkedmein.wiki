@@ -130,12 +130,3 @@ public class CommonController {
 Run your application. Try to perform signup (register) for a new user to create an account. If successful, you should be able to see new user created, and reflected on your database. 
 
 ![demo](https://i.postimg.cc/0Ng6LPdZ/ezgif-com-gif-maker-1.gif)
-
-
-# Registration Confirmation/Verification with Email
-
-//ToDo
-
-Demo
-
-![Demo](https://i.postimg.cc/C5KP7brc/ezgif-com-gif-maker-2.gif)
