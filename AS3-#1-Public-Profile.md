@@ -1,4 +1,4 @@
-//todo
+**_**This should serve as development reference only. **_**
 
 
 ## Retrieve User Profile Information in List (Bootstrap Table)
