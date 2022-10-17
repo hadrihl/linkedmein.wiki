@@ -137,7 +137,7 @@ Here we build a simple login page.
 
 ### Create a custom UserDetails class to implement UserDetails
 
-Spring Security requires an implemenation of `UserDetails` interface in order to know about the authenticated user information. So here we created `CustomUserDetails` class. 
+Spring Security requires an implemenation of `UserDetails` interface in order to know about the authenticated user information. So here we created `CustomUserDetails` class in your service package. 
 
 ```java
 public class CustomUserDetails implements UserDetails {
