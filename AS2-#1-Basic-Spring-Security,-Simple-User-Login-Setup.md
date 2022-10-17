@@ -44,7 +44,7 @@ This BcryptPasswordEncoder uses string hashing function to hash the string.
 
 ## Allow access to your registration page
 
-Create a package for security (in my case `com.example.linkedmein.security). Then create a simple `SecurityConfig.java` class. 
+Create a package for security (in my case `com.example.linkedmein.security`). Then create a simple `SecurityConfig.java` class. 
 
 ```java
 @Configuration
