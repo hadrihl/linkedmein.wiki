@@ -38,3 +38,5 @@ Use the following code in your JSP page:
     					<p>You're not logged in!</p>
 					</c:if>
 ```
+
+If user is not logged in, show your login button. If user is still logged in, show username (`@username`) and logout button. 
