@@ -39,4 +39,4 @@ Use the following code in your JSP page:
 					</c:if>
 ```
 
-If user is not logged in, show your login button. If user is still logged in, show username (`@username`) and logout button. 
+If user is not logged in, show your login button. If user is still logged in, show user's `@username` and logout button. 
