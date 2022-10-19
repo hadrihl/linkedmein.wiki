@@ -1,4 +1,6 @@
-update your pom.xml
+## Issue with Maven surefire plugin
+
+If you received error about `maven-surefire-plugin`, update your `pom.xml` with the following dependencies:
 
 ```xml
 <dependency>
@@ -21,4 +23,18 @@ update your pom.xml
             </dependencies>
 </plugin>
 </plugins>
+```
+
+## How can we know if user still logged in or logged out?
+
+Use the following code in your JSP page:
+
+```html
+<c:if test="${not empty loggedInUser}">
+    					<p>You're still logged in.</p>
+					</c:if>
+					
+					<c:if test="${empty loggedInUser}">
+    					<p>You're not logged in!</p>
+					</c:if>
 ```
