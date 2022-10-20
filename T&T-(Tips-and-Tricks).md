@@ -30,11 +30,11 @@ If you received error about `maven-surefire-plugin`, update your `pom.xml` with 
 Use the following code in your JSP page:
 
 ```html
-<c:if test="${not empty loggedInUser}">
+<c:if test="${not empty pageContext.request.remoteUser}">
     					<p>You're still logged in.</p>
 					</c:if>
 					
-					<c:if test="${empty loggedInUser}">
+					<c:if test="${empty pageContext.request.remoteUser}">
     					<p>You're not logged in!</p>
 					</c:if>
 ```
