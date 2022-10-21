@@ -31,7 +31,7 @@ Go to your controller and add the following code into your process registration 
 	public String register(Model model, @ModelAttribute("user") User user) {
 		
 		BCryptPasswordEncoder passwordEncoder = new BCryptPasswordEncoder();
-		String encodedPassword = user.getPassword();
+		String encodedPassword = passwordEncoder.encode(user.getPassword());
 		user.setPassword(encodedPassword);
 		
 		userService.saveUser(user);
