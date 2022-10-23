@@ -142,10 +142,21 @@ public User getUserById(Integer id) {
 ### Update your Controller class
 
 ```java
-@GetMapping("/profile")
-	public String profilePage(Model model, @RequestParam("id") Integer id) {
-		User user = userService.getUserById(id);
-		model.addAttribute("user", user);
+@Autowired
+private UserRepository userRepository;
+
+@PostMapping("/update-profile")
+	public String profilePage(Model model, @ModelAttribute("user") User tmp) {
+		User user = userService.getUserById(tmp.getId());
+
+		// set all information (from jsp) to user object. 
+		user.setFirstname(tmp.getFirstname());
+		user.setLastname(tmp.getLastname());
+		user.setCompany(tmp.getCompany());
+		user.setCity(tmp.getCity());
+		user.setCountry(tmp.getCountry());
+
+                userRepository.saveUser(user);
 		return "profile";
 	}
 ```
