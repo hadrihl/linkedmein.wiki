@@ -142,9 +142,6 @@ public User getUserById(Integer id) {
 ### Update your Controller class
 
 ```java
-@Autowired
-private UserRepository userRepository;
-
 @PostMapping("/update-profile")
 	public String profilePage(Model model, @ModelAttribute("user") User tmp) {
 		User user = userService.getUserById(tmp.getId());
@@ -156,7 +153,7 @@ private UserRepository userRepository;
 		user.setCity(tmp.getCity());
 		user.setCountry(tmp.getCountry());
 
-                userRepository.saveUser(user);
+                userService.saveUser(user);
 		return "profile";
 	}
 ```
