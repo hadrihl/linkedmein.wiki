@@ -277,7 +277,7 @@ Add this query anf function in your `UserRepository` class.
 </html>
 ```
 
-Build your `verify_fail` JSP page
+### Build your `verify_fail` JSP page
 
 ```html
 <!DOCTYPE html>
