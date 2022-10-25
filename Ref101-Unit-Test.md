@@ -3,6 +3,16 @@
 This test below create a new `user`:
 
 ```java
+@DataJpaTest
+@AutoConfigureTestDatabase(replace = Replace.NONE)
+@Rollback(false)
+public class UserRepositoryTest {
+	
+	@Autowired
+	private UserRepository userRepo;
+	
+	@Autowired
+	private TestEntityManager entityManager;
         @Test
 	public void testCreateNewUser() {
 		User admin = new User();
