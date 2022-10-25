@@ -1,6 +1,9 @@
 ### Create Unit Test - Create User
 
-This test below create a new `user`:
+Create a new unit test class named `UserRepositoryTest` in `src\test\java` project directory. 
+
+
+Write this simple unit test. This test below create a new `user`:
 
 ```java
 @DataJpaTest
@@ -53,5 +56,16 @@ public class UserRepositoryTest {
 		assertThat(repo.findById(user.getId()).get()).isEqualTo(user);
 	}
 }
+```
+
+##@ Unit Test with Mockito
+
+```xml
+<dependency>
+    <groupId>org.mockito</groupId>
+    <artifactId>mockito-core</artifactId>
+    <version>4.6.1</version>
+    <scope>test</scope>
+</dependency>
 ```
 
