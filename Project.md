@@ -20,7 +20,7 @@ User should be able to:
 ![demo](https://i.postimg.cc/ZnSQxdD1/ezgif-com-gif-maker-14.gif)
 
 * create new job posting.
-![https://i.postimg.cc/Wbc0nPwL/ezgif-com-gif-maker-15.gif]
+![demo2](https://i.postimg.cc/Wbc0nPwL/ezgif-com-gif-maker-15.gif)
 
 * manage (edit/update/delete) job posting.
 
