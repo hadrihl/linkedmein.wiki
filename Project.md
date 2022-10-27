@@ -21,7 +21,7 @@ User should be able to:
 
 ### create new job posting.
 
-![demo2](https://i.postimg.cc/Wbc0nPwL/ezgif-com-gif-maker-15.gif)
+![demo2](https://i.postimg.cc/VsqW266L/ezgif-com-gif-maker-16.gif)
 
 ### manage (edit/update/delete) job posting.
 
