@@ -15,13 +15,14 @@ _required in the Capstone Project, Depending on time availability._
 
 User should be able to:
 
-* view jobs posting.
+### view jobs posting.
 
 ![demo](https://i.postimg.cc/ZnSQxdD1/ezgif-com-gif-maker-14.gif)
 
-* create new job posting.
+### create new job posting.
+
 ![demo2](https://i.postimg.cc/Wbc0nPwL/ezgif-com-gif-maker-15.gif)
 
-* manage (edit/update/delete) job posting.
+### manage (edit/update/delete) job posting.
 
-![]
+![todo]()
