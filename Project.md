@@ -11,6 +11,10 @@ Administrator should be able to perform following functions in the portal
 P/S: _Following Functionality is part of Database Design & Will be enhanced as features as_
 _required in the Capstone Project, Depending on time availability._
 
+# Job Posting Advertisement Module
+
+![proposed-uat-jobposting](https://i.postimg.cc/5tt3ctgV/Capture.png)
+
 ## UML Class Diagram
 
 Project is still in development and it may changes. 
@@ -82,3 +86,5 @@ todo
 All inspiration and credit should go to the author [1]. 
 
 [1] [https://medium.com/javarevisited/building-persistable-one-to-one-chat-application-using-spring-boot-and-websockets-303ba5d30bb0](https://medium.com/javarevisited/building-persistable-one-to-one-chat-application-using-spring-boot-and-websockets-303ba5d30bb0)
+
+![proposed-uat-chat](https://i.postimg.cc/qRhxRZWD/Capture2.png)
