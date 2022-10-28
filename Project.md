@@ -32,3 +32,9 @@ User should be able to:
 ### manage (edit/update/delete) job posting.
 
 ![todo]()
+
+# Build Spring Boot One-to-One Chat Application using Spring Boot and WebSocket
+
+All inspiration and credit should go to the author [1]. 
+
+[1] [https://medium.com/javarevisited/building-persistable-one-to-one-chat-application-using-spring-boot-and-websockets-303ba5d30bb0](https://medium.com/javarevisited/building-persistable-one-to-one-chat-application-using-spring-boot-and-websockets-303ba5d30bb0)
