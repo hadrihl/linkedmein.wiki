@@ -39,7 +39,7 @@ todo
 
 ## Tips and Tricks (T&T)
 
-### Tick multiple checkboxes to enable submit button
+### 1. Tick multiple checkboxes to enable submit button
 
 ```html
 <!-- checkboxes -->
@@ -79,6 +79,13 @@ todo
     	}
     }
 </script>
+```
+
+### 3. Print time on JSP
+
+```html
+<%@ page import="java.time.format.DateTimeFormatter" %>
+Updated on: ${job.updatedOn.format( DateTimeFormatter.ofPattern("dd.MM.yyyy HH.mm"))} <-- need to show pretty time :(
 ```
 
 # Build Spring Boot One-to-One Chat Application using Spring Boot and WebSocket
