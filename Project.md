@@ -31,7 +31,51 @@ User should be able to:
 
 ### manage (edit/update/delete) job posting.
 
-![todo]()
+todo
+
+## Tips and Tricks (T&T)
+
+### Tick multiple checkboxes to enable submit button
+
+```html
+<!-- checkboxes -->
+<div class="form-check mt-5">
+    <input class="form-check-input" type="checkbox" value="" id="checkbox1">
+  	<label class="form-check-label" for="flexCheckDefault">
+    	<small class="form-text text-muted">I hereby declare that the information provided is true and correct. I also understand that any 
+    				willful dishonesty may render immediate removal of this job post and lawful consideration by LinkedMeIn Company.</small>
+  	</label>
+</div>
+<div class="form-check">
+    <input class="form-check-input" type="checkbox" value="" id="checkbox2">
+  	<label class="form-check-label" for="flexCheckDefault">
+    	<small class="form-text text-muted">I agree to the terms and conditions as set out by the user agreement and our terms of service.</small>
+  	</label>
+</div>
+
+<!-- js to check checkboxes -->
+<script>
+    $('#submit').prop("disabled", true);
+    	
+    $(".form-check-input").on("change", function() {
+    	verifyCheckboxes("checkbox1", "checkbox2");
+    });
+    	
+    function verifyCheckboxes(element1, element2) {
+    	var submitBtn = document.getElementById("submit");
+    	var checkbox1 = document.getElementById("checkbox1");
+    	var checkbox2 = document.getElementById("checkbox2");
+    		
+    	if(checkbox1.checked == true && checkbox2.checked == true) {
+    		submitBtn.class = "submit";
+    		submitBtn.removeAttribute("disabled");
+    	} else {
+    		submitBtn.class = "button:disabled";
+    		submitBtn.setAttribute("disabled", "disabled");
+    	}
+    }
+</script>
+```
 
 # Build Spring Boot One-to-One Chat Application using Spring Boot and WebSocket
 
