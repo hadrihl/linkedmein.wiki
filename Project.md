@@ -13,6 +13,8 @@ _required in the Capstone Project, Depending on time availability._
 
 ## UML Class Diagram
 
+Project is still in development and it may changes. 
+
 ![uml-diagram](https://i.postimg.cc/FsnVQvf5/Job-Posting.jpg)
 
 ## Post Job Opportunities in the Portal
