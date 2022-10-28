@@ -11,6 +11,10 @@ Administrator should be able to perform following functions in the portal
 P/S: _Following Functionality is part of Database Design & Will be enhanced as features as_
 _required in the Capstone Project, Depending on time availability._
 
+## UML Class Diagram
+
+![uml-diagram](https://i.postimg.cc/FsnVQvf5/Job-Posting.jpg)
+
 ## Post Job Opportunities in the Portal
 
 User should be able to:
