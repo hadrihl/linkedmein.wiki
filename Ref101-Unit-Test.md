@@ -1,3 +1,11 @@
+### Pre-requisites
+
+* Setup Maven on your machine. Make sure it works. 
+
+* Type command `$ mvn surefire-report:report` on your terminal. This will generate report on your project `target > site > surefire-report.html`. 
+
+* View and/or add your report.
+
 ### Add Reporting plugins in `pom.xml`
 
 Make sure you put this section after `</build>` section. 
