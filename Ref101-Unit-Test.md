@@ -1,3 +1,28 @@
+### Add Reporting plugins in `pom.xml`
+
+```xml
+<reporting>
+    	<plugins>
+      		<plugin>
+        		<groupId>org.apache.maven.plugins</groupId>
+        		<artifactId>maven-surefire-report-plugin</artifactId>
+        		<version>3.0.0-M7</version>
+      		</plugin>
+      		
+      		<plugin>
+      			<groupId>org.apache.maven.plugins</groupId>
+    			<artifactId>maven-site-plugin</artifactId>
+    			<version>4.0.0-M3</version>
+      		</plugin>
+      		<plugin>
+            	<groupId>org.apache.maven.plugins</groupId>
+            	<artifactId>maven-jxr-plugin</artifactId>
+            	<version>3.3.0</version>
+        	</plugin>
+    	</plugins>
+  	</reporting>
+```
+
 ### Create Unit Test - Create User
 
 Create a new unit test class named `UserRepositoryTest` in `src\test\java` project directory. 
