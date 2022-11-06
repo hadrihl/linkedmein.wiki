@@ -1,5 +1,7 @@
 ### Add Reporting plugins in `pom.xml`
 
+Make sure you put this section after `</build>` section. 
+
 ```xml
 <reporting>
     	<plugins>
