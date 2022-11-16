@@ -66,3 +66,6 @@ Second, modify your `Controller` class to add `updateUsername` method. Here we w
 		return "redirect:profile?id=" + userid;
 	}
 ```
+
+## Implement prettytime
+
