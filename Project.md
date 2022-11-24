@@ -21,6 +21,25 @@ Project is still in development and it may changes.
 
 ![uml-diagram](https://i.postimg.cc/FsnVQvf5/Job-Posting.jpg)
 
+## Create table
+
+```sql
+create table `post` (
+	id int(11) not null auto_increment,
+    position varchar(255) not null,
+    company varchar(255) not null, 
+    city varchar(255) not null,
+    country varchar(255) not null,
+    salary varchar(255) not null,
+    content longtext not null,
+    created_on datetime,
+    updated_on datetime,
+    img varchar(255),
+    status boolean,
+    primary key (id)
+);
+```
+
 ## Post Job Opportunities in the Portal
 
 User should be able to:
