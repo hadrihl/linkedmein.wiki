@@ -126,7 +126,7 @@ Add Security taglib dependency:
 	}
 ```
 
-Modify navbar component, by adding `Manage Users` link, and this link can be seen by account-type `ADMIN` only. 
+Modify navbar component, by adding `Manage Users` link, and this link can be seen by account-type `ADMIN` only. So far the page is not exist yet (TBD). 
 
 ```html
 <%@ taglib prefix="sec" uri="http://www.springframework.org/security/tags" %>
@@ -137,3 +137,4 @@ Modify navbar component, by adding `Manage Users` link, and this link can be see
                                 </li>
                                 </sec:authorize>
 ```
+
