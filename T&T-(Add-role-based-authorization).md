@@ -51,4 +51,45 @@ CREATE TABLE `users_roles` (
 );
 ```
 
+### Create a repository named `RoleRepository`
+
+```
+@Repository
+public interface RoleRepository extends JpaRepository<Role, Integer> {
+	
+	@Query("SELECT r FROM Role r WHERE r.name = :name")
+	public Role findRolebyName(String name);
+}
+```
+
+### Create a simple unit tests to create and assign roles
+
+```
+	@Test
+	public void test_create_user_roles() {
+		Role role_admin = new Role("ADMIN");
+		Role role_user = new Role("USER");
+		
+		roleRepository.saveAll(List.of(role_user, role_admin));
+	}
+	
+	@Test
+	public void test_add_roles_to_user() {
+		User user_admin = userRepository.findUserByEmail("hadrihilmi@gmail.com");
+		
+		if(user_admin != null) {
+			Role USER = roleRepository.getReferenceById(9);
+			Role ADMIN = roleRepository.getReferenceById(10);
+			
+			user_admin.addRoles(ADMIN);
+			user_admin.addRoles(USER);
+			userRepository.save(user_admin);
+		}
+		
+		Set<Role> roles = user_admin.getRoles();
+		
+		assertThat(roles.size()).isEqualTo(roleRepository.findAll().size());
+	}
+```
+
 ### 
