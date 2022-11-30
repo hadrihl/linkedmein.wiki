@@ -107,3 +107,33 @@ public interface RoleRepository extends JpaRepository<Role, Integer> {
 		return authorities;
 	}
 ```
+
+### Add simple link to allow only `ADMIN` account-type to see it
+
+Add Security taglib dependency:
+
+```xml
+	@Override
+	public Collection<? extends GrantedAuthority> getAuthorities() {
+		Set<Role> roles = user.getRoles();
+		List<SimpleGrantedAuthority> authorities = new ArrayList<>();
+		
+		for(Role role : roles) {
+			authorities.add(new SimpleGrantedAuthority(role.getName()));
+		}
+		
+		return authorities;
+	}
+```
+
+Modify navbar component, by adding `Manage Users` link, and this link can be seen by account-type `ADMIN` only. 
+
+```html
+<%@ taglib prefix="sec" uri="http://www.springframework.org/security/tags" %>
+                                <sec:authorize access="hasAuthority('ADMIN')">
+                                <li><a class="dropdown-item" href="/users">
+                                	<i class="fa-solid fa-table-columns"></i>
+                                	Manage Users</a>
+                                </li>
+                                </sec:authorize>
+```
