@@ -24,5 +24,16 @@ Please follow this guideline: https://stackoverflow.com/questions/71696763/how-t
 
 6. Install New Software on Eclipse (`Eclipse > Help > Install New Software`). Locate `ObjectAid` directory. 
 
-5. Add to your `eclipse.ini` the following vmargs: `--add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.base/java.text=ALL-UNNAMED --add-opens=java.desktop/java.awt.font=ALL-UNNAMED`
+7. Option: Add to your `eclipse.ini` the following vmargs: `--add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.base/java.text=ALL-UNNAMED --add-opens=java.desktop/java.awt.font=ALL-UNNAMED`
+
+## How to generate class diagram
+
+Simply drag-and-drop the package into ObjectAid workspace will generate the intended class diagram. 
+
+
+# Useful References:
+
+[1] [https://stackoverflow.com/questions/71696763/how-to-install-objectaid-in-2022](https://stackoverflow.com/questions/71696763/how-to-install-objectaid-in-2022)
+
+[2] [https://stackoverflow.com/questions/68589918/objectaid-unhandled-event-loop-exception/70785096#70785096](https://stackoverflow.com/questions/68589918/objectaid-unhandled-event-loop-exception/70785096#70785096)
 
